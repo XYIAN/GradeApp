@@ -86,3 +86,9 @@ lint/tmp/
 
 # Android Profiling
 *.hprof
+
+# Tracked-noise guard (added during time-capsule cleanup)
+.idea/
+.gradle/
+*.iml
+local.properties
