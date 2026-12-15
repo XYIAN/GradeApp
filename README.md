@@ -9,7 +9,7 @@ GradeApp is an Android app for tracking courses, assignments and grades. It was 
 - Create an account and log in (local user table)
 - Create and list courses a user is enrolled in; edit and delete a course
 - Add, edit and delete assignments for a course (assignment dashboard)
-- Grade categories and grades per assignment, stored per course/enrollment
+- Grade categories and grades per assignment
 - Data lives in an on-device Room (SQLite) database, with a `Prepopulate` helper for seed data
 
 ## Team
@@ -33,7 +33,7 @@ Counts are by GitHub account and undercount commits made under other author name
 
 ## Stack (as it was)
 
-- Java 8, Android Gradle build (Gradle 5.6.4 wrapper)
+- Java (the Travis config used JDK 8), Android Gradle plugin 3.6.2, Gradle 5.6.4 wrapper
 - `compileSdkVersion` 29, `minSdkVersion` 26, `targetSdkVersion` 29, build tools 29.0.3
 - Room 1.1.1 (`android.arch.persistence.room`), AppCompat 1.2.0, ConstraintLayout 2.0.1, RecyclerView 1.1.0, CardView 1.0.0
 - Tests: JUnit 4.12, AndroidX Test / Espresso 3.3.0
